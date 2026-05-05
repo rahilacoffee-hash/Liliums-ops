@@ -31,7 +31,7 @@ const Navbar = () => {
           href="#"
           className="text-xl font-bold tracking-tight hover:text-primary"
         >
-          LILIUMS<span className="text-primary">OPS</span>
+          BYTE<span className="text-primary">CODE</span>
         </a>
 
         <div className=" hidden md:flex  items-center gap-1">

@@ -69,7 +69,7 @@ const Hero = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm LILIUMS<span className="text-primary">OPS</span> - a web
+                Hi, I'm BYTE<span className="text-primary">CODE</span> - a web
                 developer specializing in React, Node.js, and Javascript.I build
                 scalable, performant web applications that user love.
               </p>
